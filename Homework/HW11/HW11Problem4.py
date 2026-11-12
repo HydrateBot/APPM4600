@@ -17,7 +17,7 @@ def CompTrap(a, b, n, f):
 
 def driver():
 
-    x_values = [2, 4, 6, 8, 10]
+    xValues = [2, 4, 6, 8, 10]
     
     a = 0
     b = 50
@@ -27,7 +27,7 @@ def driver():
     nLag = 5
     nodes, weights = laggauss(nLag)
 
-    for x in x_values:
+    for x in xValues:
 
         f = lambda t: t**(x - 1) * np.exp(-t)
         exact = gamma(x)
